@@ -1,0 +1,89 @@
+{
+  "portal": "https://b24-8m8gnk.bitrix24.ru",
+  "userId": "1",
+  "scheduleHash": "1d13f99c8cacdeaf197303a08fed38fc269b72a246ee40fdaf810bce6393b824",
+  "lessons": {
+    "dec-02-1010": {
+      "eventId": "22"
+    },
+    "dec-02-1200": {
+      "eventId": "24",
+      "taskId": "22"
+    },
+    "dec-02-1340": {
+      "eventId": "26"
+    },
+    "dec-02-1520": {
+      "eventId": "28",
+      "taskId": "24"
+    },
+    "dec-03-1010": {
+      "eventId": "30",
+      "taskId": "26"
+    },
+    "dec-03-1200": {
+      "eventId": "32"
+    },
+    "dec-09-1010": {
+      "eventId": "34"
+    },
+    "dec-09-1200": {
+      "eventId": "36",
+      "taskId": "28"
+    },
+    "dec-09-1340": {
+      "eventId": "38",
+      "taskId": "30"
+    },
+    "dec-10-1010": {
+      "eventId": "40",
+      "taskId": "32"
+    },
+    "dec-10-1200": {
+      "eventId": "42"
+    },
+    "dec-16-1010": {
+      "eventId": "44"
+    },
+    "dec-16-1200": {
+      "eventId": "46",
+      "taskId": "34"
+    },
+    "dec-16-1340": {
+      "eventId": "48"
+    },
+    "dec-16-1520": {
+      "eventId": "50",
+      "taskId": "36"
+    },
+    "dec-17-1010": {
+      "eventId": "52",
+      "taskId": "38"
+    },
+    "dec-17-1200": {
+      "eventId": "54"
+    },
+    "dec-23-1010": {
+      "eventId": "56"
+    },
+    "dec-23-1200": {
+      "eventId": "58",
+      "taskId": "40"
+    },
+    "dec-23-1340": {
+      "eventId": "60",
+      "taskId": "42"
+    },
+    "dec-24-1010": {
+      "eventId": "62",
+      "taskId": "44",
+      "eventDeleted": true,
+      "eventDeletedResult": true,
+      "taskDeleted": true,
+      "taskDeletedResult": null
+    },
+    "dec-24-1200": {
+      "eventId": "64"
+    }
+  }
+}

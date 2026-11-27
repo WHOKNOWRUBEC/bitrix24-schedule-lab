@@ -1,0 +1,13 @@
+{
+  "name": "bitrix24-schedule-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Общая часть лабораторной: расписание и подготовка через REST API Битрикс24",
+  "engines": { "node": ">=20.6.0" },
+  "scripts": {
+    "preview": "node index.mjs",
+    "upload": "node --env-file=.env index.mjs --apply",
+    "test": "node --test"
+  }
+}

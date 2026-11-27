@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+output/*
+!output/state.json
+node_modules/
+.DS_Store

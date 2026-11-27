@@ -1,0 +1,147 @@
+{
+  "checkedAt": "2026-11-26T13:31:17.982Z",
+  "eventCount": 21,
+  "verifiedEventCount": 21,
+  "verifiedTaskCount": 11,
+  "deletedEventAbsent": true,
+  "deletedTaskError": "Ошибка API (ERROR_CORE): TASKS_ERROR_EXCEPTION_#1; Task not found or not accessible; 1/TE/TASK_NOT_FOUND_OR_NOT_ACCESSIBLE<br>",
+  "rows": [
+    {
+      "id": "dec-02-1010",
+      "eventId": "22",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-02-1200",
+      "eventId": "24",
+      "taskId": "22",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-02-1340",
+      "eventId": "26",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-02-1520",
+      "eventId": "28",
+      "taskId": "24",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-03-1010",
+      "eventId": "30",
+      "taskId": "26",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-03-1200",
+      "eventId": "32",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-09-1010",
+      "eventId": "34",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-09-1200",
+      "eventId": "36",
+      "taskId": "28",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-09-1340",
+      "eventId": "38",
+      "taskId": "30",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-10-1010",
+      "eventId": "40",
+      "taskId": "32",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-10-1200",
+      "eventId": "42",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-16-1010",
+      "eventId": "44",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-16-1200",
+      "eventId": "46",
+      "taskId": "34",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-16-1340",
+      "eventId": "48",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-16-1520",
+      "eventId": "50",
+      "taskId": "36",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-17-1010",
+      "eventId": "52",
+      "taskId": "38",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-17-1200",
+      "eventId": "54",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-23-1010",
+      "eventId": "56",
+      "eventVerified": true,
+      "taskVerified": false
+    },
+    {
+      "id": "dec-23-1200",
+      "eventId": "58",
+      "taskId": "40",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-23-1340",
+      "eventId": "60",
+      "taskId": "42",
+      "eventVerified": true,
+      "taskVerified": true
+    },
+    {
+      "id": "dec-24-1200",
+      "eventId": "64",
+      "eventVerified": true,
+      "taskVerified": false
+    }
+  ]
+}

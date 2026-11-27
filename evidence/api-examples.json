@@ -1,0 +1,102 @@
+[
+  {
+    "time": "2026-11-26T13:30:36.465Z",
+    "httpMethod": "POST",
+    "method": "calendar.event.add",
+    "request": {
+      "type": "user",
+      "ownerId": 1,
+      "auto_detect_section": "Y",
+      "name": "Кинетика фотохимических процессов — Лекция",
+      "from": "2026-12-02T10:10:00+03:00",
+      "to": "2026-12-02T11:40:00+03:00",
+      "skip_time": "N",
+      "description": "Занятие №1. Создано через REST API в рамках лабораторной работы. Группа ФЗПм-251."
+    },
+    "httpStatus": 200,
+    "response": {
+      "result": 22,
+      "time": {
+        "start": 1795699836,
+        "finish": 1795699836.469363,
+        "duration": 0.4693629741668701,
+        "processing": 0,
+        "date_start": "2026-11-26T16:30:36+03:00",
+        "date_finish": "2026-11-26T16:30:36+03:00",
+        "operating_reset_at": 1795700400,
+        "operating": 0
+      }
+    }
+  },
+  {
+    "time": "2026-11-26T13:30:36.855Z",
+    "httpMethod": "POST",
+    "method": "task.item.add",
+    "request": {
+      "0": {
+        "TITLE": "Подготовиться к занятию 2: Производственная практика, научно-исследовательская работа",
+        "RESPONSIBLE_ID": 1,
+        "CREATED_BY": 1,
+        "DEADLINE": "2026-12-01T12:00:00+03:00"
+      }
+    },
+    "httpStatus": 200,
+    "response": {
+      "result": 22,
+      "time": {
+        "start": 1795699836,
+        "finish": 1795699836.838614,
+        "duration": 0.8386139869689941,
+        "processing": 0,
+        "date_start": "2026-11-26T16:30:36+03:00",
+        "date_finish": "2026-11-26T16:30:36+03:00",
+        "operating_reset_at": 1795700400,
+        "operating": 0.21526002883911133
+      }
+    }
+  },
+  {
+    "time": "2026-11-26T13:30:48.876Z",
+    "httpMethod": "POST",
+    "method": "calendar.event.delete",
+    "request": {
+      "id": 62
+    },
+    "httpStatus": 200,
+    "response": {
+      "result": true,
+      "time": {
+        "start": 1795699848,
+        "finish": 1795699848.882036,
+        "duration": 0.8820359706878662,
+        "processing": 0,
+        "date_start": "2026-11-26T16:30:48+03:00",
+        "date_finish": "2026-11-26T16:30:48+03:00",
+        "operating_reset_at": 1795700400,
+        "operating": 0.15086889266967773
+      }
+    }
+  },
+  {
+    "time": "2026-11-26T13:30:49.720Z",
+    "httpMethod": "POST",
+    "method": "task.item.delete",
+    "request": {
+      "0": 44
+    },
+    "httpStatus": 200,
+    "response": {
+      "result": null,
+      "time": {
+        "start": 1795699849,
+        "finish": 1795699849.726254,
+        "duration": 0.7262539863586426,
+        "processing": 0,
+        "date_start": "2026-11-26T16:30:49+03:00",
+        "date_finish": "2026-11-26T16:30:49+03:00",
+        "operating_reset_at": 1795700400,
+        "operating": 3.9688806533813477
+      }
+    }
+  }
+]
